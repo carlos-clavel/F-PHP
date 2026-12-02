@@ -1,0 +1,11 @@
+O ZIP original continha os seguintes arquivos PNG como ponteiros Git LFS, e não como imagens binárias:
+- 2.png
+- 3.png
+- Captura_de_tela_2026-09-15_112123.png
+- Captura_de_tela_2026-09-15_112134.png
+- Captura_de_tela_2026-09-15_112207.png
+- Captura_de_tela_2026-09-15_112233.png
+- Captura_de_tela_2026-09-15_112247.png
+- Captura_de_tela_2026-09-15_112313.png
+- Captura_de_tela_2026-09-15_112349.png
+Os objetos de mídia originais precisam ser exportados do Git LFS para que possam ser restaurados no projeto PHP.
